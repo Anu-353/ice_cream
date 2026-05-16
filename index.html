@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>🍦 Ice Cream Delight</h1>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#flavors">Flavors</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h2>Delicious Ice Cream for Everyone</h2>
+            <p>Fresh • Creamy • Sweet</p>
+            <button onclick="showMessage()">Order Now</button>
+        </div>
+    </section>
+
+    <section class="flavors" id="flavors">
+        <h2>Our Flavors</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Chocolate</h3>
+                <p>Rich chocolate flavor with creamy texture.</p>
+            </div>
+
+            <div class="card">
+                <h3>Vanilla</h3>
+                <p>Classic vanilla made with fresh milk.</p>
+            </div>
+
+            <div class="card">
+                <h3>Strawberry</h3>
+                <p>Sweet strawberry delight with real fruits.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            We serve fresh and tasty ice cream made with love and premium ingredients.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Ice Cream Delight | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
